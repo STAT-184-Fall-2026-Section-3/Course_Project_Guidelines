@@ -10,7 +10,7 @@ The purpose of this project is to provide you with an opportunity to put into pr
 
 This project has several key dates that you need to be aware of.
 
-1) Final Project Guidelines Template Repo becomes available--Nov. 20th, 2026
+1) Final Project Guidelines Template Repo becomes available--Nov. 30th, 2026
 2) Code Interview sign-ups become available--Nov. 20th, 2026
 3) Code Interviews--Nov. 30th-Dec. 4th (out of class; in Thomas 331B with Abby at your reserved time)
 4) Teams get finalized and make group contracts--Nov. 30th, 2026 (in class)
