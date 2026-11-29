@@ -1,6 +1,6 @@
 # Stat 184 Final Project--Fall 2026
 
-This repo will serve as the template file for the final course project. Further, this README file contains the project guidelines as a checklist, key dates to be aware of, the list of learning outcomes being assessed with this project, and a few suggestions. Be sure to read through all portions of the README carefully.
+This repo will serve as the template file for the final course project. Further, this README file contains the project guidelines as a checklist, key dates to be aware of, the list of learning outcomes being assessed with this project, and a few suggestions. Be sure to read through all portions of the README carefully. For your final GitHub repository, you should update this README, leaving only the checklist, and adding the description and takeaways of your analysis similar to what we've practiced in class.
 
 ## Project Purpose
 
@@ -31,7 +31,7 @@ I've provided the project guidelines as a checklist in this README. This means t
 - [ ] Make sure that each team member has access to the repo.
 - [ ] Come up with a topic and set of research questions your team will explore.
 - [ ] Complete and submit your group's teamwork contract (available on Nov. 30th)
-- [ ] Make a plan for your work. You should get your data sources and initial work plan approved by <mark>Friday, Dec. 4, 2024</mark>.
+- [ ] Make a plan for your work. You should get your data sources and initial work plan approved by the end of class on Friday, Dec. 4.
 - [ ] Locate appropriate data sources for your project.
   - [ ] Your main data source may __not__ be one that we used in class, nor be found in any R package, nor posted on Kaggle.com with accompanying analysis. Check out the following sources for inspiration:
     - [ ] https://data.fivethirtyeight.com/
@@ -63,7 +63,6 @@ I've provided the project guidelines as a checklist in this README. This means t
   - [ ] Your report should narrative text (beyond explaining tables and figures) that explains the context and helps the reader make sense of what is going on.
   - [ ] __Optional:__ For those who want to challenge themselves further, feel free to include a section on using other statistical methods such as hypothesis testing, regression, ANOVA, or machine learning--see Chapter 18 of the Data Computing eBook.
   - [ ]  You should properly cite any work you reference (including data) according to your choice of citation style. I've included files for APA7 and MLA9 as part of this template. If you want to use a different citation style, you will need download the CSL file from the [Zotero Style Respository](https://www.zotero.org/styles/) and include it in your team's repo.
-    - __Fail Safe:__ You can also put your citations as footnotes. 
 - [ ] Use GitHub to share changes and edits; there should be multiple commits to your repo.
   - [ ] Each team member must have at least two (2) commits in the repo's history.
   - [ ] There should be at must be at least one Pull Request that resulted in a successful merging of two branches.
@@ -76,7 +75,7 @@ I've provided the project guidelines as a checklist in this README. This means t
 - [ ] Complete your Work-in-Progress Presentation (details below)
 - [ ] Finalize your work and submit your report as a __PDF__ to the appropriate submission portal in Canvas by the deadline.
   - [ ] As a comment on your submission, include a link to your team's project repo.
-- [ ] Each team member must complete their own copy of the Self & Peer Evaluations QMD file and upload the rendered file (HTML, PDF, or Word) to the appropriate submission portal in Canvas by the deadline.
+- [ ] Each team member must complete their own copy of the Self & Peer Evaluations QMD file and upload the rendered file (HTML, PDF, or Word) to the appropriate submission portal in Canvas by the deadline (submission portal will not open until Finals Week).
 
 ## Work-in-Progress Presentations
 
@@ -117,7 +116,7 @@ In the last week of classes (Dec. 9th and 11th), each group will give a short pr
 + __Can we use a past project from another course for this project?__
   + No. Submitted work that you already received a grade in another course is a violation of Academic Integrity.
 + __Can we use a project from another (current) course for this project?__
-  + No. There is not enough time for the faculty to meet and negotiate how one project will fully satisify the requirements for the separate courses.
+  + No. There is not enough time for the faculty to meet and negotiate how one project will fully satisfy the requirements for the separate courses.
 + __One of the team members works in a research lab. Can we use data from that lab for our project?__
   + YES! Provided you have permission from the lab's Principle Investigator (PI).
 + __Can we use the data from another course's project?__
